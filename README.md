@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=EssienAbasiama" alt="ivylegend" /></a> </p>
 
-- 🌱 I’m currently learning **React Native**
+- 🌱 I’m currently developing products using **React Native**
 
 - 👯 I’m looking to collaborate on **frontend and Java aspect of any project**
 
