@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://essienabasiama.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=660&lines=I+build+React+web+apps+%26+React+Native+mobile+apps;2+production+apps+live+on+the+App+Store+%26+Google+Play;1%2C200%2B+employees+use+an+app+I+built;1%2C690%2B+contributions+in+2026+and+counting" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=660&lines=I+build+React+web+apps+%26+React+Native+mobile+apps;10%2B+production+apps+live+on+the+App+Store+%26+Google+Play;1%2C200%2B+employees+use+an+app+I+built;1%2C690%2B+contributions+in+2026+and+counting" alt="Typing intro" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 <table align="center">
   <tr>
     <td align="center" width="190"><h2>5+</h2><sub>YEARS SHIPPING<br />PRODUCTION CODE</sub></td>
-    <td align="center" width="190"><h2>2</h2><sub>APPS LIVE ON<br />APP STORE &amp; GOOGLE PLAY</sub></td>
+    <td align="center" width="190"><h2>10+</h2><sub>APPS LIVE ON<br />APP STORE &amp; GOOGLE PLAY</sub></td>
     <td align="center" width="190"><h2>1,200+</h2><sub>EMPLOYEES USING<br />AN APP I BUILT</sub></td>
     <td align="center" width="190"><h2>1,690+</h2><sub>GITHUB CONTRIBUTIONS<br />IN 2026</sub></td>
   </tr>
@@ -42,7 +42,7 @@ const essien = {
   role:       "Senior Mobile Engineer @ QClose",
   stack:      ["React Native", "React", "TypeScript", "Next.js", "Node.js"],
   backend:    ["Java", "Spring Boot", "PostgreSQL", "Redis"],
-  impact:     ["2 apps in the stores", "+40% engagement", "-50% page load time"],
+  impact:     ["10+ apps in the stores", "+40% engagement", "-50% page load time"],
   lookingFor: "Frontend / Mobile roles on products people use every day",
 };
 ```
